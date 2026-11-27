@@ -1,0 +1,12 @@
+Copyright (c) 2026 Sensore
+
+Tous droits réservés.
+
+Ce plugin est distribué pour permettre aux détenteurs d'un compte Sensore de
+brancher leur skillothèque sur Claude. Il ne contient aucun code exécutable :
+il déclare l'adresse du serveur Sensore, et rien d'autre.
+
+Le savoir servi par ce connecteur appartient aux personnes qui l'ont enregistré.
+L'utiliser dans une conversation est permis ; le redistribuer ne l'est pas.
+
+Aucune garantie n'est donnée quant à la disponibilité du service.

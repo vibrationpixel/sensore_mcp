@@ -1,0 +1,29 @@
+{
+  "name": "sensore",
+  "version": "1.0.0",
+  "description": "Vos skills Sensore dans Claude. Le savoir d'experts qui ont parlé, chargé à la demande, toujours dans la version que vous utilisez.",
+  "author": {
+    "name": "Sensore",
+    "url": "https://www.sensore.io"
+  },
+  "homepage": "https://www.sensore.io",
+  "repository": "https://github.com/vibrationpixel/sensore_mcp",
+  "license": "UNLICENSED",
+  "keywords": [
+    "skills",
+    "savoir",
+    "experts",
+    "mcp"
+  ],
+  "mcpServers": {
+    "sensore": {
+      "type": "http",
+      "url": "https://www.sensore.io/mcp"
+    }
+  },
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.senso.re/",
+  "supportUrl": "https://www.senso.re/mentions-legales/",
+  "privacyPolicyUrl": "https://www.senso.re/confidentialite/",
+  "termsOfServiceUrl": "https://www.senso.re/conditions/"
+}

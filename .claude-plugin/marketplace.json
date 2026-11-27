@@ -1,0 +1,32 @@
+{
+  "name": "sensore",
+  "owner": {
+    "name": "Sensore",
+    "url": "https://www.sensore.io"
+  },
+  "metadata": {
+    "description": "La marketplace Sensore : le savoir d'experts qui ont parlé, utilisable dans Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sensore",
+      "source": "./sensore",
+      "description": "Vos skills Sensore dans Claude. Le savoir d'experts qui ont parlé, chargé à la demande, toujours dans la version que vous utilisez.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Sensore",
+        "url": "https://www.sensore.io"
+      },
+      "homepage": "https://www.sensore.io",
+      "license": "UNLICENSED",
+      "keywords": [
+        "skills",
+        "savoir",
+        "experts",
+        "mcp"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
