@@ -52,6 +52,16 @@ compte, onglet Connexions.
 Claude Code, qui ne sait pas ouvrir cette page, utilise une clé que vous créez
 au même endroit.
 
+## Un problème ?
+
+Ce dépôt est un **miroir** : il est recopié depuis le projet Sensore à chaque
+publication, et une modification faite ici serait écrasée au prochain passage.
+
+Pour signaler quelque chose, écrivez depuis votre compte sur
+[www.sensore.io](https://www.sensore.io), onglet Connexions. Les problèmes de
+connexion s'y règlent mieux qu'ici : ils tiennent presque toujours au compte,
+pas au manifeste.
+
 ## Le mode d'emploi
 
 Tout est sur [www.sensore.io](https://www.sensore.io), onglet Connexions de
