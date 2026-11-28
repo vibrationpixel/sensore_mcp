@@ -22,8 +22,8 @@
     }
   },
   "icon": "./assets/logo.png",
-  "documentationUrl": "https://www.senso.re/",
-  "supportUrl": "https://www.senso.re/mentions-legales/",
-  "privacyPolicyUrl": "https://www.senso.re/confidentialite/",
-  "termsOfServiceUrl": "https://www.senso.re/conditions/"
+  "documentationUrl": "https://www.sensore.io/mcp-doc",
+  "supportUrl": "https://www.sensore.io/mcp-doc",
+  "privacyPolicyUrl": "https://www.sensore.io/confidentialite",
+  "termsOfServiceUrl": "https://www.sensore.io/conditions"
 }
