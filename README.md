@@ -43,6 +43,14 @@ Quatre outils, tous en **lecture seule** :
 Il ne lit rien d'autre : ni vos fichiers, ni vos autres comptes. Il n'écrit
 jamais.
 
+Et, depuis l'extension officielle `io.modelcontextprotocol/skills`, vos skills
+n'arrivent plus seulement comme du texte rendu par un outil : ils arrivent comme
+de **vrais skills**, avec leur `SKILL.md`, leur frontmatter et leurs annexes.
+Claude les voit dans sa liste de skills, n'ouvre une annexe qu'au moment où elle
+lui sert, et recalcule la taille et l'empreinte SHA-256 de chaque fichier avant
+de s'en servir. Les quatre outils restent là pour les clients qui ne connaissent
+pas encore l'extension.
+
 ## L'authentification
 
 La connexion passe par une page Sensore où vous vous identifiez. Claude ne voit

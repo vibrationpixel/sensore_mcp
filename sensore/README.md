@@ -20,6 +20,12 @@ de l'expert entre dans la conversation, et les réponses s'appuient dessus.
   à votre configuration.
 - **Le catalogue, cherchable.** Vous pouvez aussi chercher parmi les skills
   publiés que vous n'avez pas encore, et lire ceux qui sont gratuits.
+- **De vrais skills, pas un long texte.** Le connecteur suit l'extension
+  officielle `io.modelcontextprotocol/skills` : vos skills apparaissent dans
+  Claude comme des skills, avec leur `SKILL.md`, leur frontmatter et leurs
+  annexes, et Claude ne charge une annexe qu'au moment où elle lui sert. Chaque
+  fichier est annoncé avec sa taille et son empreinte SHA-256, que Claude
+  recalcule avant de s'en servir.
 
 ## Comment ça marche
 
